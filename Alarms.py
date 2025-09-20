@@ -2,6 +2,10 @@
 This module's purpose is to provide function which will build alarm tag json files for Importing
 into the ignition designer.
 """
+import json
+
+import regex as re
+
 
 
 def generate_e_designer_alarms(inputTextFile, outputJsonFile):
@@ -11,10 +15,11 @@ def generate_e_designer_alarms(inputTextFile, outputJsonFile):
     name = ""
     comment = ""
     defaultValue = ""
+    await_name_end = False
     await_io_end = False
     await_comment_end = False
     names_collection_for_page_done = False
-    NAME_COL_MAX_LEN = 12
+    NAME_COL_MAX_LEN = 21
     IO_COL_MAX_LEN = 11
     COMMENT_COL_MAX_LEN = 13
 
@@ -26,11 +31,28 @@ def generate_e_designer_alarms(inputTextFile, outputJsonFile):
         content = file.read().splitlines()
 
         for line in content:
+            if line.startswith('Page'):
+                ## remove Page indexing from line
+                print(line)
+                pattern = r'([\D|_]{1,}\d)'
+                bits = re.findall(pattern, line)
+                if len(bits) > 2:
+                    names.append(bits[2])
+                    if len(bits[2]) >= NAME_COL_MAX_LEN:
+                        await_name_end = True
+
+
             if len(line) <= NAME_COL_MAX_LEN and not names_collection_for_page_done:
                 if not (line.startswith('I/O')
                         or line.startswith('Comment')
+                        or await_name_end
                         or line.startswith('DB')):
-                            names.append(line)
+                            if await_name_end:
+                                names[-1] += line
+                                await_name_end = False
+                            else:
+                                names.append(line)
+
                 else:
                     names_collection_for_page_done = True
                     continue
@@ -60,12 +82,34 @@ def generate_e_designer_alarms(inputTextFile, outputJsonFile):
                     await_comment_end = False
                     continue
 
-            if line.startswith('Page') or line.startswith('Project'):
+            if line.startswith('Project'):
                 names_collection_for_page_done = False
                 continue
+    tag_provider = "[default]"
+    for name, item_path, comment in zip(names, ios, comments):
+        opc_item_path = f"ns\u003d1;s\u003d{tag_provider}{item_path}"
+        alarm_tag_json = {
+            "valueSource": "opc",
+            "opcItemPath": opc_item_path,
+            "dataType": "Boolean",
+            "alarms": [
+                {
+                    "mode": "Inequality",
+                    "name": "Alarm",
+                    "label": "Default",
+                    "displayPath": comment,
+                    "ackMode": "Auto"
+                }
+            ],
+            "name": name,
+            "tagType": "AtomicTag",
+            "opcServer": "Ignition OPC UA Server"
+            }
+        tags.append(alarm_tag_json)
 
-#    print(content)
-# print(content)
+
+    with open(outputJsonFile, 'w') as f:
+        json.dump(tags, f, indent=4)
 
 if __name__ == "__main__":
-    generate_e_designer_alarms('./in/alarms.txt', '../out/alarms.json')
+    generate_e_designer_alarms('./in/alarms.txt', './out/alarms.json')

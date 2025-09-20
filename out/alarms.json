@@ -1,0 +1,648 @@
+[
+    {
+        "valueSource": "opc",
+        "opcItemPath": "ns=1;s=[default]DB605.DBD8",
+        "dataType": "Boolean",
+        "alarms": [
+            {
+                "mode": "Inequality",
+                "name": "Alarm",
+                "label": "Default",
+                "displayPath": "",
+                "ackMode": "Auto"
+            }
+        ],
+        "name": "Page:2/240Name",
+        "tagType": "AtomicTag",
+        "opcServer": "Ignition OPC UA Server"
+    },
+    {
+        "valueSource": "opc",
+        "opcItemPath": "ns=1;s=[default]DB660.DBX0.0",
+        "dataType": "Boolean",
+        "alarms": [
+            {
+                "mode": "Inequality",
+                "name": "Alarm",
+                "label": "Default",
+                "displayPath": "Alarm 00:M121 fault",
+                "ackMode": "Auto"
+            }
+        ],
+        "name": "Actual_Value",
+        "tagType": "AtomicTag",
+        "opcServer": "Ignition OPC UA Server"
+    },
+    {
+        "valueSource": "opc",
+        "opcItemPath": "ns=1;s=[default]DB660.DBX1.2",
+        "dataType": "Boolean",
+        "alarms": [
+            {
+                "mode": "Inequality",
+                "name": "Alarm",
+                "label": "Default",
+                "displayPath": "Alarm 10:Spare other faults",
+                "ackMode": "Auto"
+            }
+        ],
+        "name": "ALARM_0_OP",
+        "tagType": "AtomicTag",
+        "opcServer": "Ignition OPC UA Server"
+    },
+    {
+        "valueSource": "opc",
+        "opcItemPath": "ns=1;s=[default]DB660.DBX1.3",
+        "dataType": "Boolean",
+        "alarms": [
+            {
+                "mode": "Inequality",
+                "name": "Alarm",
+                "label": "Default",
+                "displayPath": "Alarm 11:Spare other faults",
+                "ackMode": "Auto"
+            }
+        ],
+        "name": "ALARM_10_OP",
+        "tagType": "AtomicTag",
+        "opcServer": "Ignition OPC UA Server"
+    },
+    {
+        "valueSource": "opc",
+        "opcItemPath": "ns=1;s=[default]DB660.DBX1.4",
+        "dataType": "Boolean",
+        "alarms": [
+            {
+                "mode": "Inequality",
+                "name": "Alarm",
+                "label": "Default",
+                "displayPath": "Alarm 12:Spare other faults",
+                "ackMode": "Auto"
+            }
+        ],
+        "name": "ALARM_11_OP",
+        "tagType": "AtomicTag",
+        "opcServer": "Ignition OPC UA Server"
+    },
+    {
+        "valueSource": "opc",
+        "opcItemPath": "ns=1;s=[default]DB660.DBX1.5",
+        "dataType": "Boolean",
+        "alarms": [
+            {
+                "mode": "Inequality",
+                "name": "Alarm",
+                "label": "Default",
+                "displayPath": "Alarm 13:Spare other faults",
+                "ackMode": "Auto"
+            }
+        ],
+        "name": "ALARM_12_OP",
+        "tagType": "AtomicTag",
+        "opcServer": "Ignition OPC UA Server"
+    },
+    {
+        "valueSource": "opc",
+        "opcItemPath": "ns=1;s=[default]DB660.DBX1.6",
+        "dataType": "Boolean",
+        "alarms": [
+            {
+                "mode": "Inequality",
+                "name": "Alarm",
+                "label": "Default",
+                "displayPath": "Alarm 14:Spare other faults",
+                "ackMode": "Auto"
+            }
+        ],
+        "name": "ALARM_13_OP",
+        "tagType": "AtomicTag",
+        "opcServer": "Ignition OPC UA Server"
+    },
+    {
+        "valueSource": "opc",
+        "opcItemPath": "ns=1;s=[default]DB660.DBX1.7",
+        "dataType": "Boolean",
+        "alarms": [
+            {
+                "mode": "Inequality",
+                "name": "Alarm",
+                "label": "Default",
+                "displayPath": "Alarm 15:Spare other faults",
+                "ackMode": "Auto"
+            }
+        ],
+        "name": "ALARM_14_OP",
+        "tagType": "AtomicTag",
+        "opcServer": "Ignition OPC UA Server"
+    },
+    {
+        "valueSource": "opc",
+        "opcItemPath": "ns=1;s=[default]DB660.DBX2.0",
+        "dataType": "Boolean",
+        "alarms": [
+            {
+                "mode": "Inequality",
+                "name": "Alarm",
+                "label": "Default",
+                "displayPath": "Alarm 16:V101 fault",
+                "ackMode": "Auto"
+            }
+        ],
+        "name": "ALARM_15_OP",
+        "tagType": "AtomicTag",
+        "opcServer": "Ignition OPC UA Server"
+    },
+    {
+        "valueSource": "opc",
+        "opcItemPath": "ns=1;s=[default]DB660.DBX2.1",
+        "dataType": "Boolean",
+        "alarms": [
+            {
+                "mode": "Inequality",
+                "name": "Alarm",
+                "label": "Default",
+                "displayPath": "Alarm 17:V102 fault",
+                "ackMode": "Auto"
+            }
+        ],
+        "name": "ALARM_16_OP",
+        "tagType": "AtomicTag",
+        "opcServer": "Ignition OPC UA Server"
+    },
+    {
+        "valueSource": "opc",
+        "opcItemPath": "ns=1;s=[default]DB660.DBX2.2",
+        "dataType": "Boolean",
+        "alarms": [
+            {
+                "mode": "Inequality",
+                "name": "Alarm",
+                "label": "Default",
+                "displayPath": "Alarm 18:V107B fault",
+                "ackMode": "Auto"
+            }
+        ],
+        "name": "ALARM_17_OP",
+        "tagType": "AtomicTag",
+        "opcServer": "Ignition OPC UA Server"
+    },
+    {
+        "valueSource": "opc",
+        "opcItemPath": "ns=1;s=[default]DB660.DBX2.3",
+        "dataType": "Boolean",
+        "alarms": [
+            {
+                "mode": "Inequality",
+                "name": "Alarm",
+                "label": "Default",
+                "displayPath": "Alarm 19:V101B fault",
+                "ackMode": "Auto"
+            }
+        ],
+        "name": "ALARM_18_OP",
+        "tagType": "AtomicTag",
+        "opcServer": "Ignition OPC UA Server"
+    },
+    {
+        "valueSource": "opc",
+        "opcItemPath": "ns=1;s=[default]DB660.DBX0.1",
+        "dataType": "Boolean",
+        "alarms": [
+            {
+                "mode": "Inequality",
+                "name": "Alarm",
+                "label": "Default",
+                "displayPath": "Alarm 01:M123 fault",
+                "ackMode": "Auto"
+            }
+        ],
+        "name": "ALARM_19_OP",
+        "tagType": "AtomicTag",
+        "opcServer": "Ignition OPC UA Server"
+    },
+    {
+        "valueSource": "opc",
+        "opcItemPath": "ns=1;s=[default]DB660.DBX2.4",
+        "dataType": "Boolean",
+        "alarms": [
+            {
+                "mode": "Inequality",
+                "name": "Alarm",
+                "label": "Default",
+                "displayPath": "Alarm 20:V104 fault",
+                "ackMode": "Auto"
+            }
+        ],
+        "name": "ALARM_1_OP",
+        "tagType": "AtomicTag",
+        "opcServer": "Ignition OPC UA Server"
+    },
+    {
+        "valueSource": "opc",
+        "opcItemPath": "ns=1;s=[default]DB660.DBX2.5",
+        "dataType": "Boolean",
+        "alarms": [
+            {
+                "mode": "Inequality",
+                "name": "Alarm",
+                "label": "Default",
+                "displayPath": "Alarm 21:V201B fault",
+                "ackMode": "Auto"
+            }
+        ],
+        "name": "ALARM_20_OP",
+        "tagType": "AtomicTag",
+        "opcServer": "Ignition OPC UA Server"
+    },
+    {
+        "valueSource": "opc",
+        "opcItemPath": "ns=1;s=[default]DB660.DBX2.6",
+        "dataType": "Boolean",
+        "alarms": [
+            {
+                "mode": "Inequality",
+                "name": "Alarm",
+                "label": "Default",
+                "displayPath": "Alarm 22:V204 fault",
+                "ackMode": "Auto"
+            }
+        ],
+        "name": "ALARM_21_OP",
+        "tagType": "AtomicTag",
+        "opcServer": "Ignition OPC UA Server"
+    },
+    {
+        "valueSource": "opc",
+        "opcItemPath": "ns=1;s=[default]DB660.DBX2.7",
+        "dataType": "Boolean",
+        "alarms": [
+            {
+                "mode": "Inequality",
+                "name": "Alarm",
+                "label": "Default",
+                "displayPath": "Alarm 23:V101A ISB fault",
+                "ackMode": "Auto"
+            }
+        ],
+        "name": "ALARM_22_OP",
+        "tagType": "AtomicTag",
+        "opcServer": "Ignition OPC UA Server"
+    },
+    {
+        "valueSource": "opc",
+        "opcItemPath": "ns=1;s=[default]DB660.DBX3.0",
+        "dataType": "Boolean",
+        "alarms": [
+            {
+                "mode": "Inequality",
+                "name": "Alarm",
+                "label": "Default",
+                "displayPath": "Alarm 24:V201A ISB fault",
+                "ackMode": "Auto"
+            }
+        ],
+        "name": "ALARM_23_OP",
+        "tagType": "AtomicTag",
+        "opcServer": "Ignition OPC UA Server"
+    },
+    {
+        "valueSource": "opc",
+        "opcItemPath": "ns=1;s=[default]DB660.DBX3.1",
+        "dataType": "Boolean",
+        "alarms": [
+            {
+                "mode": "Inequality",
+                "name": "Alarm",
+                "label": "Default",
+                "displayPath": "Alarm 25:V401 fault",
+                "ackMode": "Auto"
+            }
+        ],
+        "name": "ALARM_24_OP",
+        "tagType": "AtomicTag",
+        "opcServer": "Ignition OPC UA Server"
+    },
+    {
+        "valueSource": "opc",
+        "opcItemPath": "ns=1;s=[default]DB660.DBX3.2",
+        "dataType": "Boolean",
+        "alarms": [
+            {
+                "mode": "Inequality",
+                "name": "Alarm",
+                "label": "Default",
+                "displayPath": "Alarm 26:V403 fault",
+                "ackMode": "Auto"
+            }
+        ],
+        "name": "ALARM_25_OP",
+        "tagType": "AtomicTag",
+        "opcServer": "Ignition OPC UA Server"
+    },
+    {
+        "valueSource": "opc",
+        "opcItemPath": "ns=1;s=[default]DB660.DBX3.3",
+        "dataType": "Boolean",
+        "alarms": [
+            {
+                "mode": "Inequality",
+                "name": "Alarm",
+                "label": "Default",
+                "displayPath": "Alarm 27:V301 fault",
+                "ackMode": "Auto"
+            }
+        ],
+        "name": "ALARM_26_OP",
+        "tagType": "AtomicTag",
+        "opcServer": "Ignition OPC UA Server"
+    },
+    {
+        "valueSource": "opc",
+        "opcItemPath": "ns=1;s=[default]DB660.DBX3.4",
+        "dataType": "Boolean",
+        "alarms": [
+            {
+                "mode": "Inequality",
+                "name": "Alarm",
+                "label": "Default",
+                "displayPath": "Alarm 28:V302B fault",
+                "ackMode": "Auto"
+            }
+        ],
+        "name": "ALARM_27_OP",
+        "tagType": "AtomicTag",
+        "opcServer": "Ignition OPC UA Server"
+    },
+    {
+        "valueSource": "opc",
+        "opcItemPath": "ns=1;s=[default]DB660.DBX3.5",
+        "dataType": "Boolean",
+        "alarms": [
+            {
+                "mode": "Inequality",
+                "name": "Alarm",
+                "label": "Default",
+                "displayPath": "Alarm 29:V303 fault",
+                "ackMode": "Auto"
+            }
+        ],
+        "name": "ALARM_28_OP",
+        "tagType": "AtomicTag",
+        "opcServer": "Ignition OPC UA Server"
+    },
+    {
+        "valueSource": "opc",
+        "opcItemPath": "ns=1;s=[default]DB660.DBX0.2",
+        "dataType": "Boolean",
+        "alarms": [
+            {
+                "mode": "Inequality",
+                "name": "Alarm",
+                "label": "Default",
+                "displayPath": "Alarm 02:M124 fault",
+                "ackMode": "Auto"
+            }
+        ],
+        "name": "ALARM_29_OP",
+        "tagType": "AtomicTag",
+        "opcServer": "Ignition OPC UA Server"
+    },
+    {
+        "valueSource": "opc",
+        "opcItemPath": "ns=1;s=[default]DB660.DBX3.6",
+        "dataType": "Boolean",
+        "alarms": [
+            {
+                "mode": "Inequality",
+                "name": "Alarm",
+                "label": "Default",
+                "displayPath": "Alarm 30:V304B fault",
+                "ackMode": "Auto"
+            }
+        ],
+        "name": "ALARM_2_OP",
+        "tagType": "AtomicTag",
+        "opcServer": "Ignition OPC UA Server"
+    },
+    {
+        "valueSource": "opc",
+        "opcItemPath": "ns=1;s=[default]DB660.DBX3.7",
+        "dataType": "Boolean",
+        "alarms": [
+            {
+                "mode": "Inequality",
+                "name": "Alarm",
+                "label": "Default",
+                "displayPath": "Alarm 31:V221 fault",
+                "ackMode": "Auto"
+            }
+        ],
+        "name": "ALARM_30_OP",
+        "tagType": "AtomicTag",
+        "opcServer": "Ignition OPC UA Server"
+    },
+    {
+        "valueSource": "opc",
+        "opcItemPath": "ns=1;s=[default]DB660.DBX4.0",
+        "dataType": "Boolean",
+        "alarms": [
+            {
+                "mode": "Inequality",
+                "name": "Alarm",
+                "label": "Default",
+                "displayPath": "Alarm 32:V202 fault",
+                "ackMode": "Auto"
+            }
+        ],
+        "name": "ALARM_31_OP",
+        "tagType": "AtomicTag",
+        "opcServer": "Ignition OPC UA Server"
+    },
+    {
+        "valueSource": "opc",
+        "opcItemPath": "ns=1;s=[default]DB660.DBX4.1",
+        "dataType": "Boolean",
+        "alarms": [
+            {
+                "mode": "Inequality",
+                "name": "Alarm",
+                "label": "Default",
+                "displayPath": "Alarm 33:TT165 broken",
+                "ackMode": "Auto"
+            }
+        ],
+        "name": "ALARM_32_OP",
+        "tagType": "AtomicTag",
+        "opcServer": "Ignition OPC UA Server"
+    },
+    {
+        "valueSource": "opc",
+        "opcItemPath": "ns=1;s=[default]DB660.DBX4.2",
+        "dataType": "Boolean",
+        "alarms": [
+            {
+                "mode": "Inequality",
+                "name": "Alarm",
+                "label": "Default",
+                "displayPath": "Alarm 34:TT265 broken",
+                "ackMode": "Auto"
+            }
+        ],
+        "name": "ALARM_33_OP",
+        "tagType": "AtomicTag",
+        "opcServer": "Ignition OPC UA Server"
+    },
+    {
+        "valueSource": "opc",
+        "opcItemPath": "ns=1;s=[default]DB660.DBX4.3",
+        "dataType": "Boolean",
+        "alarms": [
+            {
+                "mode": "Inequality",
+                "name": "Alarm",
+                "label": "Default",
+                "displayPath": "Alarm 35:TT260 broken",
+                "ackMode": "Auto"
+            }
+        ],
+        "name": "ALARM_34_OP",
+        "tagType": "AtomicTag",
+        "opcServer": "Ignition OPC UA Server"
+    },
+    {
+        "valueSource": "opc",
+        "opcItemPath": "ns=1;s=[default]DB660.DBX4.4",
+        "dataType": "Boolean",
+        "alarms": [
+            {
+                "mode": "Inequality",
+                "name": "Alarm",
+                "label": "Default",
+                "displayPath": "Alarm 36:TT180 CIP fault",
+                "ackMode": "Auto"
+            }
+        ],
+        "name": "ALARM_35_OP",
+        "tagType": "AtomicTag",
+        "opcServer": "Ignition OPC UA Server"
+    },
+    {
+        "valueSource": "opc",
+        "opcItemPath": "ns=1;s=[default]DB660.DBX4.5",
+        "dataType": "Boolean",
+        "alarms": [
+            {
+                "mode": "Inequality",
+                "name": "Alarm",
+                "label": "Default",
+                "displayPath": "Alarm 37:TT280 CIP fault",
+                "ackMode": "Auto"
+            }
+        ],
+        "name": "ALARM_36_OP",
+        "tagType": "AtomicTag",
+        "opcServer": "Ignition OPC UA Server"
+    },
+    {
+        "valueSource": "opc",
+        "opcItemPath": "ns=1;s=[default]DB660.DBX4.6",
+        "dataType": "Boolean",
+        "alarms": [
+            {
+                "mode": "Inequality",
+                "name": "Alarm",
+                "label": "Default",
+                "displayPath": "Alarm 38:V107A fault",
+                "ackMode": "Auto"
+            }
+        ],
+        "name": "ALARM_37_OP",
+        "tagType": "AtomicTag",
+        "opcServer": "Ignition OPC UA Server"
+    },
+    {
+        "valueSource": "opc",
+        "opcItemPath": "ns=1;s=[default]DB660.DBX4.7",
+        "dataType": "Boolean",
+        "alarms": [
+            {
+                "mode": "Inequality",
+                "name": "Alarm",
+                "label": "Default",
+                "displayPath": "Alarm 39:TT163 Broken",
+                "ackMode": "Auto"
+            }
+        ],
+        "name": "ALARM_38_OP",
+        "tagType": "AtomicTag",
+        "opcServer": "Ignition OPC UA Server"
+    },
+    {
+        "valueSource": "opc",
+        "opcItemPath": "ns=1;s=[default]DB660.DBX0.3",
+        "dataType": "Boolean",
+        "alarms": [
+            {
+                "mode": "Inequality",
+                "name": "Alarm",
+                "label": "Default",
+                "displayPath": "Alarm 03:M124 rotation fault",
+                "ackMode": "Auto"
+            }
+        ],
+        "name": "ALARM_39_OP",
+        "tagType": "AtomicTag",
+        "opcServer": "Ignition OPC UA Server"
+    },
+    {
+        "valueSource": "opc",
+        "opcItemPath": "ns=1;s=[default]DB660.DBX5.0",
+        "dataType": "Boolean",
+        "alarms": [
+            {
+                "mode": "Inequality",
+                "name": "Alarm",
+                "label": "Default",
+                "displayPath": "Alarm 40:Power break",
+                "ackMode": "Auto"
+            }
+        ],
+        "name": "ALARM_3_OP",
+        "tagType": "AtomicTag",
+        "opcServer": "Ignition OPC UA Server"
+    },
+    {
+        "valueSource": "opc",
+        "opcItemPath": "ns=1;s=[default]DB660.DBX5.1",
+        "dataType": "Boolean",
+        "alarms": [
+            {
+                "mode": "Inequality",
+                "name": "Alarm",
+                "label": "Default",
+                "displayPath": "Alarm",
+                "ackMode": "Auto"
+            }
+        ],
+        "name": "ALARM_40_OP",
+        "tagType": "AtomicTag",
+        "opcServer": "Ignition OPC UA Server"
+    },
+    {
+        "valueSource": "opc",
+        "opcItemPath": "ns=1;s=[default]DB660.DBX5.2",
+        "dataType": "Boolean",
+        "alarms": [
+            {
+                "mode": "Inequality",
+                "name": "Alarm",
+                "label": "Default",
+                "displayPath": "Alarm 42:TT110 fault",
+                "ackMode": "Auto"
+            }
+        ],
+        "name": "ALARM_41_OP",
+        "tagType": "AtomicTag",
+        "opcServer": "Ignition OPC UA Server"
+    }
+]
