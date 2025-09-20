@@ -1,0 +1,154 @@
+Page:2/240Name
+Actual_Value
+ALARM_0_OP
+ALARM_10_OP
+ALARM_11_OP
+ALARM_12_OP
+ALARM_13_OP
+ALARM_14_OP
+ALARM_15_OP
+ALARM_16_OP
+ALARM_17_OP
+ALARM_18_OP
+ALARM_19_OP
+ALARM_1_OP
+ALARM_20_OP
+ALARM_21_OP
+ALARM_22_OP
+ALARM_23_OP
+ALARM_24_OP
+ALARM_25_OP
+ALARM_26_OP
+ALARM_27_OP
+ALARM_28_OP
+ALARM_29_OP
+ALARM_2_OP
+ALARM_30_OP
+ALARM_31_OP
+ALARM_32_OP
+ALARM_33_OP
+ALARM_34_OP
+ALARM_35_OP
+ALARM_36_OP
+ALARM_37_OP
+ALARM_38_OP
+ALARM_39_OP
+ALARM_3_OP
+ALARM_40_OP
+ALARM_41_OP
+ALARM_42_OP
+I/O
+Comment
+DB605.DBD8
+DB660.DBX0. Alarm 00:M121
+0
+fault
+DB660.DBX1. Alarm 10:Spare
+2
+other faults
+DB660.DBX1. Alarm 11:Spare
+3
+other faults
+DB660.DBX1. Alarm 12:Spare
+4
+other faults
+DB660.DBX1. Alarm 13:Spare
+5
+other faults
+DB660.DBX1. Alarm 14:Spare
+6
+other faults
+DB660.DBX1. Alarm 15:Spare
+7
+other faults
+DB660.DBX2. Alarm 16:V101
+0
+fault
+DB660.DBX2. Alarm 17:V102
+1
+fault
+DB660.DBX2. Alarm 18:V107B
+2
+fault
+DB660.DBX2. Alarm 19:V101B
+3
+fault
+DB660.DBX0. Alarm 01:M123
+1
+fault
+DB660.DBX2. Alarm 20:V104
+4
+fault
+DB660.DBX2. Alarm 21:V201B
+5
+fault
+DB660.DBX2. Alarm 22:V204
+6
+fault
+DB660.DBX2. Alarm 23:V101A
+7
+ISB fault
+DB660.DBX3. Alarm 24:V201A
+0
+ISB fault
+DB660.DBX3. Alarm 25:V401
+1
+fault
+DB660.DBX3. Alarm 26:V403
+2
+fault
+DB660.DBX3. Alarm 27:V301
+3
+fault
+DB660.DBX3. Alarm 28:V302B
+4
+fault
+DB660.DBX3. Alarm 29:V303
+5
+fault
+DB660.DBX0. Alarm 02:M124
+2
+fault
+DB660.DBX3. Alarm 30:V304B
+6
+fault
+DB660.DBX3. Alarm 31:V221
+7
+fault
+DB660.DBX4. Alarm 32:V202
+0
+fault
+DB660.DBX4. Alarm 33:TT165
+1
+broken
+DB660.DBX4. Alarm 34:TT265
+2
+broken
+DB660.DBX4. Alarm 35:TT260
+3
+broken
+DB660.DBX4. Alarm 36:TT180
+4
+CIP fault
+DB660.DBX4. Alarm 37:TT280
+5
+CIP fault
+DB660.DBX4. Alarm 38:V107A
+6
+fault
+DB660.DBX4. Alarm 39:TT163
+7
+Broken
+DB660.DBX0. Alarm 03:M124
+3
+rotation fault
+DB660.DBX5. Alarm 40:Power
+0
+break
+DB660.DBX5. Alarm
+1
+41:Emergency stop
+DB660.DBX5. Alarm 42:TT110
+2
+fault
+Project: Q5843900117_AlsafeC1.mpa.zip E1101 Landscape 1.5xS7 ISO over TCP/IP/S7 ISO over TCP/IP 4.07.02
